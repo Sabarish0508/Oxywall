@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  font-size: 90%;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
+
+.green-gradient {
+  background: linear-gradient(135deg, #064e3b 0%, #059669 60%, #10b981 100%);
+}
+
+@keyframes progress {
+  from { width: 0%; }
+  to { width: 100%; }
+}

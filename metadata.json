@@ -1,0 +1,7 @@
+{
+  "name": "OxyWall",
+  "description": "A high-end urban sustainability platform for vertical garden installations aimed at reducing air pollution in Delhi.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
